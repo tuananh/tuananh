@@ -13,6 +13,7 @@ I'm passionated about all things security, AI, container, k8s and cloud.
 
 My latest interest are currently in
 
+- [mcp-relay](https://github.com/tuananh/mcp-relay): MCP Relay is a self-hosted platform for managing MCP (Model Context Protocol) servers, profiles, API keys, OAuth clients and AI tasks.
 - [fastvm](https://github.com/tuananh/fastvm): Hardware-isolated microVMs that snap & awake in milliseconds.
 - LLM/AI stuff like MCP. My most recent project is [hyper-mcp](https://github.com/tuananh/hyper-mcp). A Rust based MCP server with WASM plugin architecture.
 - Software supply chain security.
@@ -22,6 +23,7 @@ My latest interest are currently in
 
 ## Projects
 
+- [mcp-relay](https://github.com/tuananh/mcp-relay): MCP Relay is a self-hosted platform for managing MCP (Model Context Protocol) servers, profiles, API keys, OAuth clients and AI tasks.
 - [fastvm](https://github.com/tuananh/fastvm): Hardware-isolated microVMs that snap & awake in milliseconds.
 - [hyper-mcp](https://github.com/tuananh/hyper-mcp): A Model Context Protocol (MCP) server with a plugin system powered by WebAssembly & OCI registry. I've moved on and it now lives at [hyper-mcp-rs/hyper-mcp](https://github.com/hyper-mcp-rs/hyper-mcp), currently maintained by [Joseph Wortmann](https://github.com/joseph-wortmann).
 - [camaro](https://github.com/tuananh/camaro): Transform XML to JSON using custom XPath template. Focus on performance.
